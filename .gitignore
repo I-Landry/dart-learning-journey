@@ -1,0 +1,16 @@
+# Generated files
+**/.dart_tool/
+**/build/
+
+# IDE files
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+# Logs
+*.log
